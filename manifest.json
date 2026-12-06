@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "format": "QBE3-ZLIB-PBKDF2-HMAC256",
+  "download_url": "https://github.com/omayqr/MCQ_BANK/releases/download/v1.0.0/qbank_v1.0.0.qbe",
+  "file_name": "qbank_v1.0.0.qbe",
+  "file_size_bytes": 4214152,
+  "file_sha256": "94afa69e2e7d77bb203ae3ac5f77a4025abeb34eccca9f9773a22c8fec0eef17",
+  "plain_db_sha256": "f320a1e1ee1604ca0c55a46bf1e24cf49d7eccff670384b2ab0796e7bc1cd3d1",
+  "counts": {
+    "books": 12,
+    "chapters": 264,
+    "questions": 12141
+  }
+}
